@@ -194,6 +194,7 @@ const ProfessionalResults = () => {
     return (
         <section
             id="results"
+            aria-labelledby="results-heading"
             className="
         relative
         overflow-hidden
@@ -326,7 +327,7 @@ const ProfessionalResults = () => {
 
                     {/* Heading */}
 
-                    <h2
+                    {/* <h2
                         className="
               text-3xl
               font-extrabold
@@ -339,11 +340,30 @@ const ProfessionalResults = () => {
                     >
                         The Best Possible{" "}
                         <span className="text-[var(--accent)]">Results</span>
+                    </h2> */}
+
+
+                    <h2
+                        id="results-heading"
+                        className="
+        text-3xl
+        font-extrabold
+        leading-tight
+        tracking-tight
+        text-[var(--doctor-text)]
+        sm:text-4xl
+        lg:text-5xl
+    "
+                    >
+                        Dental Treatment{" "}
+                        <span className="text-[var(--accent)]">
+                            Results in Muzaffarpur
+                        </span>
                     </h2>
 
                     {/* Description */}
 
-                    <p
+                    {/* <p
                         className="
               mx-auto
               mt-3
@@ -356,6 +376,23 @@ const ProfessionalResults = () => {
                     >
                         Experience the confidence and freshness of a bright, healthy smile
                         after your professional dental treatment.
+                    </p> */}
+
+                    <p
+                        className="
+        mx-auto
+        mt-3
+        max-w-3xl
+        text-sm
+        leading-6
+        text-[var(--doctor-muted)]
+        sm:text-base
+    "
+                    >
+                        Explore dental treatment before-and-after photographs from
+                        The SmileMax Dental Clinic, Juran Chhapra, Muzaffarpur.
+                        See examples of dental care involving teeth cleaning,
+                        braces, zirconia crowns, dental implants and other treatments.
                     </p>
                 </motion.div>
 
@@ -499,7 +536,7 @@ const ProfessionalResults = () => {
                                     >
                                         <img
                                             src={currentResult.before.image}
-                                            alt="Before Treatment"
+                                            alt={`${currentResult.treatment} before treatment at The SmileMax Dental Clinic, Muzaffarpur`}
                                             draggable="false"
                                             className="
                         absolute
@@ -566,7 +603,7 @@ const ProfessionalResults = () => {
                                     >
                                         <img
                                             src={currentResult.after.image}
-                                            alt="After Treatment"
+                                            alt={`${currentResult.treatment} after treatment at The SmileMax Dental Clinic, Muzaffarpur`}
                                             draggable="false"
                                             className="
                         absolute
@@ -908,7 +945,9 @@ const ProfessionalResults = () => {
 
                                 <img
                                     src={card.image}
-                                    alt={card.title}
+                                    alt={`${card.title} at The SmileMax Dental Clinic in Muzaffarpur, Bihar`}
+                                    loading="lazy"
+                                    decoding="async"
                                     draggable="false"
                                     className="
                     absolute

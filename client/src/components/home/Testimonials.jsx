@@ -105,6 +105,7 @@ const Testimonials = () => {
     return (
         <section
             id="testimonials"
+            aria-labelledby="testimonials-heading"
             className="
         relative
         overflow-hidden
@@ -228,17 +229,26 @@ const Testimonials = () => {
                     </div>
 
                     <h2
+                        id="testimonials-heading"
                         className="
-              text-4xl
-              font-bold
-              leading-tight
-              text-[var(--doctor-text)]
-              sm:text-5xl
-              lg:text-6xl
-            "
+        text-4xl
+        font-bold
+        leading-tight
+        text-[var(--doctor-text)]
+        sm:text-5xl
+        lg:text-6xl
+    "
                     >
-                        Happy Stories
+                        Patient Reviews of{" "}
+                        <span className="text-[var(--accent)]">
+                            The SmileMax Dental Clinic
+                        </span>
                     </h2>
+                    <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[var(--doctor-muted)] sm:text-base">
+                        Read about patients' experiences at The SmileMax Dental Clinic
+                        in Juran Chhapra, Muzaffarpur, Bihar. We value patient feedback
+                        and strive to provide comfortable, personalized dental care.
+                    </p>
                 </motion.div>
 
                 {/* =========================================
@@ -353,7 +363,7 @@ const Testimonials = () => {
                                         {imageLoaded ? (
                                             <img
                                                 src={currentImage}
-                                                alt={testimonial.name}
+                                                alt={`Patient testimonial profile of ${testimonial.name}`}
                                                 className="
                           block
                           h-full
@@ -414,7 +424,7 @@ const Testimonials = () => {
                     PATIENT NAME
                 ================================== */}
 
-                                <p
+                                {/* <p
                                     className="
                     mt-3
                     text-sm
@@ -423,7 +433,17 @@ const Testimonials = () => {
                   "
                                 >
                                     {testimonial.name}
-                                </p>
+                                </p> */}
+
+                                <div className="mt-3 text-center">
+                                    <p className="text-sm font-bold text-[var(--doctor-text)]">
+                                        {testimonial.name}
+                                    </p>
+
+                                    <p className="mt-1 text-xs text-[var(--doctor-muted)]">
+                                        {testimonial.role}
+                                    </p>
+                                </div>
 
                                 {/* =================================
                     QUOTE
@@ -451,7 +471,7 @@ const Testimonials = () => {
                     TITLE
                 ================================== */}
 
-                                <h3
+                                {/* <h3
                                     className="
                     mt-1
                     text-2xl
@@ -461,13 +481,25 @@ const Testimonials = () => {
                   "
                                 >
                                     {testimonial.title}
+                                </h3> */}
+
+                                <h3
+                                    className="
+            mt-1
+            text-2xl
+            font-medium
+            text-[var(--doctor-text)]
+            sm:text-3xl
+        "
+                                >
+                                    {testimonial.title}
                                 </h3>
 
                                 {/* =================================
                     REVIEW
                 ================================== */}
 
-                                <p
+                                {/* <p
                                     className="
                     mx-auto
                     mt-4
@@ -478,6 +510,21 @@ const Testimonials = () => {
                     sm:text-base
                     sm:leading-8
                   "
+                                >
+                                    {testimonial.review}
+                                </p> */}
+
+                                <p
+                                    className="
+            mx-auto
+            mt-4
+            max-w-2xl
+            text-sm
+            leading-7
+            text-[var(--doctor-muted)]
+            sm:text-base
+            sm:leading-8
+        "
                                 >
                                     {testimonial.review}
                                 </p>

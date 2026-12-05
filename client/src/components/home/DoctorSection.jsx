@@ -124,7 +124,7 @@ const DoctorCard = ({ doctor, index }) => {
                         bg-[var(--primary-light)]
                     "
                 >
-                    <img
+                    {/* <img
                         src={doctor.image}
                         alt={`${doctor.name} - ${doctor.gender}`}
                         className="
@@ -138,8 +138,24 @@ const DoctorCard = ({ doctor, index }) => {
                             group-hover:scale-[1.04]
                             sm:h-[440px]
                         "
-                    />
+                    /> */}
 
+                    <img
+                        src={doctor.image}
+                        alt={`${doctor.name}, Dental Surgeon at The SmileMax Dental Clinic in Muzaffarpur`}
+                        loading="lazy"
+                        className="
+                            h-[380px]
+                            w-full
+                            object-cover
+                            object-top
+                            transition-transform
+                            duration-700
+                            ease-out
+                            group-hover:scale-[1.04]
+                            sm:h-[440px]
+                    "
+                    />
                     {/* Image Overlay */}
                     <div
                         className="
@@ -481,7 +497,7 @@ const DoctorSection = () => {
                     </div>
 
                     {/* Heading */}
-                    <h2
+                    {/* <h2
                         className="
                             text-3xl
                             font-bold
@@ -497,10 +513,28 @@ const DoctorSection = () => {
                         <span className="text-[var(--accent)]">
                             {" "}Our Expertise
                         </span>
+                    </h2> */}
+
+                    <h2
+                        className="
+                            text-3xl
+                            font-bold
+                            leading-tight
+                            text-[var(--doctor-text)]
+                            transition-colors
+                            duration-500
+                            sm:text-4xl
+                            lg:text-5xl
+                        "
+                    >
+                        Meet Our{" "}
+                        <span className="text-[var(--accent)]">
+                            Dentists in Muzaffarpur
+                        </span>
                     </h2>
 
                     {/* Description */}
-                    <p
+                    {/* <p
                         className="
                             mx-auto
                             mt-5
@@ -517,6 +551,25 @@ const DoctorSection = () => {
                         SmileMax. With a patient-first approach, our
                         doctors focus on comfortable care, personalized
                         treatment and healthier smiles.
+                    </p> */}
+
+                    <p
+                        className="
+                            mx-auto
+                            mt-5
+                            max-w-2xl
+                            text-sm
+                            leading-7
+                            text-[var(--doctor-muted)]
+                            transition-colors
+                            duration-500
+                            sm:text-base
+                        "
+                    >
+                        Meet the dental professionals at The SmileMax Dental Clinic
+                        in Muzaffarpur, Bihar. Our doctors focus on understanding
+                        individual dental needs and providing personalized,
+                        comfortable dental care with attention to oral health.
                     </p>
                 </motion.div>
 

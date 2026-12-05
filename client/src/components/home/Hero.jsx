@@ -2,16 +2,30 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 
 const Hero = () => {
+    // const services = [
+    //     "Tooth whitening",
+    //     "Dental check ups",
+    //     "Missing teeth",
+    //     "Dental implants",
+    // ];
+
     const services = [
-        "Tooth whitening",
-        "Dental check ups",
-        "Missing teeth",
-        "Dental implants",
+        "Teeth Whitening",
+        "Dental Check-ups",
+        "Missing Teeth Solutions",
+        "Dental Implants",
     ];
 
+
     return (
+        // <section
+        //     id="home"
+        //     className="relative min-h-[680px] overflow-hidden bg-[var(--page-bg)] transition-colors duration-500"
+        // >
+
         <section
             id="home"
+            aria-labelledby="hero-heading"
             className="relative min-h-[680px] overflow-hidden bg-[var(--page-bg)] transition-colors duration-500"
         >
             {/* =========================================
@@ -81,20 +95,38 @@ const Hero = () => {
 
                         {/* Main heading */}
 
-                        <h1 className="max-w-2xl text-4xl font-bold leading-[1.1] text-[var(--text)] sm:text-5xl lg:text-6xl">
+                        {/* <h1 className="max-w-2xl text-4xl font-bold leading-[1.1] text-[var(--text)] sm:text-5xl lg:text-6xl">
                             Transforming{" "}
                             <span className="text-[var(--accent)]">
                                 Smiles
                             </span>
-                        </h1>
+                        </h1> */}
 
+                        <h1
+                            id="hero-heading"
+                            className="max-w-2xl text-4xl font-bold leading-[1.1] text-[var(--text)] sm:text-5xl lg:text-6xl"
+                        >
+                            Best Dental Clinic in{" "}
+                            <span className="text-[var(--accent)]">
+                                Muzaffarpur
+                            </span>
+                        </h1>
                         {/* Description */}
 
-                        <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
+                        {/* <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
                             Our goal is to provide outstanding dental care that
                             is tailored to every individual needs of each
                             patient, ensuring that every visit leaves you with
                             a brighter smile and increased confidence.
+                        </p> */}
+
+                        <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
+                            Welcome to The SmileMax Dental Clinic, located in
+                            Juran Chhapra, Muzaffarpur, Bihar. We provide
+                            personalized dental care, including teeth whitening,
+                            dental check-ups, dental implants and solutions for
+                            missing teeth. Our focus is on helping patients
+                            maintain healthy teeth and confident smiles.
                         </p>
 
                         {/* Services */}
@@ -165,9 +197,15 @@ const Hero = () => {
                         {/* Large circular image */}
 
                         <div className="absolute right-0 top-2 h-[360px] w-[360px] overflow-hidden rounded-full border-[14px] border-[#315f88] bg-[var(--primary-light)] shadow-2xl transition-colors duration-500 sm:h-[430px] sm:w-[430px] lg:h-[470px] lg:w-[470px]">
-                            <img
+                            {/* <img
                                 src="/images/Dr. Nitesh Paul.PNG"
                                 alt="Dr. Nitesh Paul - Dental Surgeon"
+                                className="h-full w-full object-cover object-top"
+                            /> */}
+
+                            <img
+                                src="/images/Dr. Nitesh Paul.PNG"
+                                alt="Dr. Nitesh Paul at The SmileMax Dental Clinic, Muzaffarpur"
                                 className="h-full w-full object-cover object-top"
                             />
                         </div>
@@ -189,9 +227,15 @@ const Hero = () => {
                             }}
                             className="absolute bottom-4 left-2 z-20 h-[180px] w-[180px] overflow-hidden rounded-full border-[12px] border-[#315f88] bg-[var(--primary-light)] shadow-2xl transition-colors duration-500 sm:h-[210px] sm:w-[210px]"
                         >
-                            <img
+                            {/* <img
                                 src="/images/Dr. Aarya.PNG"
                                 alt="Dr. Aarya - Dental Surgeon"
+                                className="h-full w-full object-cover object-top"
+                            /> */}
+
+                            <img
+                                src="/images/Dr. Aarya.PNG"
+                                alt="Dr. Aarya at The SmileMax Dental Clinic, Muzaffarpur"
                                 className="h-full w-full object-cover object-top"
                             />
                         </motion.div>

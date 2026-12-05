@@ -10,6 +10,7 @@ const YoutubeSection = () => {
     return (
         <section
             id="youtube"
+            aria-labelledby="clinic-video-heading"
             className="
                 relative
                 overflow-hidden
@@ -130,7 +131,7 @@ const YoutubeSection = () => {
                         </div>
 
                         {/* Heading */}
-                        <h2
+                        {/* <h2
                             className="
                                 max-w-xl
                                 text-3xl
@@ -145,10 +146,28 @@ const YoutubeSection = () => {
                             <span className="text-[var(--accent)]">
                                 Confident Smile
                             </span>
+                        </h2> */}
+
+                        <h2
+                            id="clinic-video-heading"
+                            className="
+                                max-w-xl
+                                text-3xl
+                                font-bold
+                                leading-tight
+                                text-[var(--doctor-text)]
+                                sm:text-4xl
+                                lg:text-5xl
+                            "
+                        >
+                            Explore The SmileMax{" "}
+                            <span className="text-[var(--accent)]">
+                                Dental Clinic in Muzaffarpur
+                            </span>
                         </h2>
 
                         {/* Description */}
-                        <p
+                        {/* <p
                             className="
                                 mt-5
                                 max-w-xl
@@ -162,6 +181,21 @@ const YoutubeSection = () => {
                             dentistry. We combine professional expertise,
                             advanced treatment techniques, and a comfortable
                             patient experience.
+                        </p> */}
+                        <p
+                            className="
+                                mt-5
+                                max-w-xl
+                                text-sm
+                                leading-7
+                                text-[var(--doctor-muted)]
+                                sm:text-base
+                            "
+                        >
+                            Take a virtual look inside The SmileMax Dental Clinic,
+                            located at Juran Chhapra Main Road, Muzaffarpur, Bihar.
+                            Discover our clinic environment and approach to
+                            personalized dental care.
                         </p>
 
                         {/* Benefits */}
@@ -281,7 +315,7 @@ const YoutubeSection = () => {
                                     bg-black
                                 "
                             >
-                                <video
+                                {/* <video
                                     className="
                                         absolute
                                         inset-0
@@ -300,6 +334,26 @@ const YoutubeSection = () => {
 
                                     Your browser does not support
                                     the video tag.
+                                </video> */}
+                                <video
+                                    className="
+                                    absolute
+                                    inset-0
+                                    h-full
+                                    w-full
+                                    object-cover
+                                "
+                                    controls
+                                    playsInline
+                                    preload="metadata"
+                                    aria-label="Virtual tour of The SmileMax Dental Clinic in Muzaffarpur"
+                                >
+                                    <source
+                                        src="/videos/dental-clinic.mp4"
+                                        type="video/mp4"
+                                    />
+
+                                    Your browser does not support the video tag.
                                 </video>
 
                                 {/* Play Accent */}
@@ -333,7 +387,7 @@ const YoutubeSection = () => {
                         </div>
 
                         {/* Video Caption */}
-                        <p
+                        {/* <p
                             className="
                                 mt-4
                                 text-center
@@ -343,6 +397,17 @@ const YoutubeSection = () => {
                         >
                             Take a look inside The SmileMax
                             Dentistry
+                        </p> */}
+
+                        <p className="
+                                mt-4
+                                text-center
+                                text-xs
+                                text-[var(--doctor-muted)]
+                            "
+                        >
+                            Take a Virtual Tour of The SmileMax Dental Clinic,
+                            Muzaffarpur, Bihar
                         </p>
                     </motion.div>
                 </div>
