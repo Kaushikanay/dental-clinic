@@ -1,14 +1,8 @@
+
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 
 const Hero = () => {
-    // const services = [
-    //     "Tooth whitening",
-    //     "Dental check ups",
-    //     "Missing teeth",
-    //     "Dental implants",
-    // ];
-
     const services = [
         "Teeth Whitening",
         "Dental Check-ups",
@@ -16,21 +10,13 @@ const Hero = () => {
         "Dental Implants",
     ];
 
-
     return (
-        // <section
-        //     id="home"
-        //     className="relative min-h-[680px] overflow-hidden bg-[var(--page-bg)] transition-colors duration-500"
-        // >
-
         <section
             id="home"
             aria-labelledby="hero-heading"
             className="relative min-h-[680px] overflow-hidden bg-[var(--page-bg)] transition-colors duration-500"
         >
-            {/* =========================================
-                BACKGROUND DECORATIVE CIRCLES
-            ========================================= */}
+            {/* Background Decorative Circles */}
 
             <div className="absolute -left-32 top-20 h-80 w-80 rounded-full bg-[var(--primary-light)] opacity-20 transition-colors duration-500" />
 
@@ -38,9 +24,7 @@ const Hero = () => {
 
             <div className="absolute bottom-[-150px] left-[35%] h-[300px] w-[600px] rounded-full bg-[var(--dark)] opacity-10 transition-colors duration-500" />
 
-            {/* =========================================
-                SMALL DECORATIVE SHAPES
-            ========================================= */}
+            {/* Small Decorative Shapes */}
 
             <div className="absolute left-[40%] top-24 hidden md:block">
                 <Sparkles
@@ -58,49 +42,33 @@ const Hero = () => {
                 <div className="h-7 w-7 rotate-45 rounded-sm border border-[var(--accent-light)] opacity-40" />
             </div>
 
-            {/* =========================================
-                MAIN CONTAINER
-            ========================================= */}
+            {/* Main Container */}
 
             <div className="relative z-10 mx-auto flex min-h-[680px] max-w-7xl items-center px-6 pt-8 pb-12 lg:px-10 lg:py-[78px]">
                 <div className="grid w-full items-center gap-14 lg:grid-cols-2">
-                    {/* =========================================
-                        LEFT CONTENT
-                    ========================================= */}
+
+                    {/* Left Content */}
 
                     <motion.div
-                        initial={{
-                            opacity: 0,
-                            x: -50,
-                        }}
-                        animate={{
-                            opacity: 1,
-                            x: 0,
-                        }}
+                        initial={{ opacity: 0, x: -50 }}
+                        animate={{ opacity: 1, x: 0 }}
                         transition={{
                             duration: 0.8,
                             ease: "easeOut",
                         }}
                         className="pt-0 lg:pt-0"
                     >
-                        {/* Small heading */}
+                        {/* Small Heading */}
 
                         <div className="mb-5 flex items-center gap-3">
                             <span className="h-[2px] w-8 bg-[var(--accent)]" />
 
                             <span className="text-xs font-semibold uppercase tracking-[0.25em] text-[var(--accent)]">
-                                Welcome to Smile Max Dentistry
+                                Welcome to The SmileMax Dental Clinic, Muzaffarpur
                             </span>
                         </div>
 
-                        {/* Main heading */}
-
-                        {/* <h1 className="max-w-2xl text-4xl font-bold leading-[1.1] text-[var(--text)] sm:text-5xl lg:text-6xl">
-                            Transforming{" "}
-                            <span className="text-[var(--accent)]">
-                                Smiles
-                            </span>
-                        </h1> */}
+                        {/* Main SEO Heading */}
 
                         <h1
                             id="hero-heading"
@@ -111,22 +79,15 @@ const Hero = () => {
                                 Muzaffarpur
                             </span>
                         </h1>
-                        {/* Description */}
 
-                        {/* <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
-                            Our goal is to provide outstanding dental care that
-                            is tailored to every individual needs of each
-                            patient, ensuring that every visit leaves you with
-                            a brighter smile and increased confidence.
-                        </p> */}
+                        {/* SEO Description */}
 
                         <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
-                            Welcome to The SmileMax Dental Clinic, located in
-                            Juran Chhapra, Muzaffarpur, Bihar. We provide
-                            personalized dental care, including teeth whitening,
-                            dental check-ups, dental implants and solutions for
-                            missing teeth. Our focus is on helping patients
-                            maintain healthy teeth and confident smiles.
+                            Looking for a trusted dentist in Muzaffarpur?
+                            The SmileMax Dental Clinic in Juran Chhapra
+                            provides personalized dental care, including
+                            dental check-ups, teeth whitening, dental implants
+                            and other dental treatments.
                         </p>
 
                         {/* Services */}
@@ -175,34 +136,20 @@ const Hero = () => {
                         </div>
                     </motion.div>
 
-                    {/* =========================================
-                        RIGHT IMAGE AREA
-                    ========================================= */}
+                    {/* Right Image Area */}
 
                     <motion.div
-                        initial={{
-                            opacity: 0,
-                            scale: 0.9,
-                        }}
-                        animate={{
-                            opacity: 1,
-                            scale: 1,
-                        }}
+                        initial={{ opacity: 0, scale: 0.9 }}
+                        animate={{ opacity: 1, scale: 1 }}
                         transition={{
                             duration: 0.9,
                             delay: 0.2,
                         }}
                         className="relative mx-auto h-[420px] w-full max-w-[560px] lg:h-[520px]"
                     >
-                        {/* Large circular image */}
+                        {/* Large Circular Image */}
 
                         <div className="absolute right-0 top-2 h-[360px] w-[360px] overflow-hidden rounded-full border-[14px] border-[#315f88] bg-[var(--primary-light)] shadow-2xl transition-colors duration-500 sm:h-[430px] sm:w-[430px] lg:h-[470px] lg:w-[470px]">
-                            {/* <img
-                                src="/images/Dr. Nitesh Paul.PNG"
-                                alt="Dr. Nitesh Paul - Dental Surgeon"
-                                className="h-full w-full object-cover object-top"
-                            /> */}
-
                             <img
                                 src="/images/Dr. Nitesh Paul.PNG"
                                 alt="Dr. Nitesh Paul at The SmileMax Dental Clinic, Muzaffarpur"
@@ -210,16 +157,14 @@ const Hero = () => {
                             />
                         </div>
 
-                        {/* Image overlay */}
+                        {/* Image Overlay */}
 
                         <div className="absolute right-0 top-2 h-[360px] w-[360px] rounded-full bg-[var(--primary)] opacity-10 sm:h-[430px] sm:w-[430px] lg:h-[470px] lg:w-[470px]" />
 
-                        {/* Small circular image */}
+                        {/* Small Circular Image */}
 
                         <motion.div
-                            animate={{
-                                y: [0, -10, 0],
-                            }}
+                            animate={{ y: [0, -10, 0] }}
                             transition={{
                                 duration: 4,
                                 repeat: Infinity,
@@ -227,12 +172,6 @@ const Hero = () => {
                             }}
                             className="absolute bottom-4 left-2 z-20 h-[180px] w-[180px] overflow-hidden rounded-full border-[12px] border-[#315f88] bg-[var(--primary-light)] shadow-2xl transition-colors duration-500 sm:h-[210px] sm:w-[210px]"
                         >
-                            {/* <img
-                                src="/images/Dr. Aarya.PNG"
-                                alt="Dr. Aarya - Dental Surgeon"
-                                className="h-full w-full object-cover object-top"
-                            /> */}
-
                             <img
                                 src="/images/Dr. Aarya.PNG"
                                 alt="Dr. Aarya at The SmileMax Dental Clinic, Muzaffarpur"
@@ -240,18 +179,16 @@ const Hero = () => {
                             />
                         </motion.div>
 
-                        {/* Medical plus badge */}
+                        {/* Medical Plus Badge */}
 
                         <div className="absolute bottom-24 right-[-5px] z-30 flex h-14 w-14 items-center justify-center rounded-full bg-[var(--accent)] text-white shadow-xl transition-colors duration-300 sm:right-[-10px]">
                             <span className="text-3xl font-light">+</span>
                         </div>
 
-                        {/* Floating dental icon */}
+                        {/* Floating Dental Icon */}
 
                         <motion.div
-                            animate={{
-                                rotate: [0, 8, -8, 0],
-                            }}
+                            animate={{ rotate: [0, 8, -8, 0] }}
                             transition={{
                                 duration: 5,
                                 repeat: Infinity,
@@ -267,9 +204,7 @@ const Hero = () => {
                 </div>
             </div>
 
-            {/* =========================================
-                BOTTOM CURVED EDGE
-            ========================================= */}
+            {/* Bottom Curved Edge */}
 
             <div className="absolute bottom-[-1px] left-0 h-10 w-full overflow-hidden">
                 <div className="absolute bottom-[-35px] left-[-5%] h-20 w-[110%] rounded-[50%] bg-[var(--section-bg)]" />

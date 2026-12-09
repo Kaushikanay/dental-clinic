@@ -183,6 +183,7 @@
 // export default About;
 
 
+
 import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 
@@ -301,8 +302,8 @@ const About = () => {
 
                         <p className="mt-4 text-sm leading-7 text-[var(--muted)] transition-colors duration-500 sm:text-base">
                             From routine dental check-ups and teeth cleaning
-                            to teeth whitening, dental implants and other
-                            dental treatments, our focus is on understanding
+                            to root canal treatment, dental implants, braces
+                            and teeth whitening, our focus is on understanding
                             each patient's needs and providing comfortable,
                             attentive dental care.
                         </p>

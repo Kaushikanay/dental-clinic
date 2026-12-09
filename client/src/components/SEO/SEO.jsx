@@ -88,8 +88,8 @@ const SITE_URL = "https://www.thesmilemax.com";
 const DEFAULT_IMAGE = `${SITE_URL}/images/hero-dental.jpg`;
 
 const SEO = ({
-  title = "Best Dental Clinic in Muzaffarpur | The SmileMax",
-  description = "Looking for the best dental clinic in Muzaffarpur? Visit The SmileMax Dental Clinic for dental checkups, root canal treatment, dental implants, braces and teeth whitening.",
+  title = "Best Dental Clinic in Muzaffarpur | The SmileMax Dental Clinic",
+  description = "Looking for a trusted dentist in Muzaffarpur? Visit The SmileMax Dental Clinic in Juran Chhapra for dental check-ups, root canal treatment, dental implants, braces and teeth whitening.",
   path = "/",
   image = DEFAULT_IMAGE,
 }) => {
@@ -116,7 +116,7 @@ const SEO = ({
       meta.setAttribute("content", content);
     };
 
-    // BASIC SEO
+    // Basic SEO
     document.title = title;
 
     setMeta("description", description);
@@ -126,7 +126,7 @@ const SEO = ({
       "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     );
 
-    // CANONICAL
+    // Canonical URL
     let canonical = document.head.querySelector(
       'link[rel="canonical"]'
     );
@@ -139,7 +139,7 @@ const SEO = ({
 
     canonical.setAttribute("href", canonicalUrl);
 
-    // OPEN GRAPH
+    // Open Graph
     setMeta("og:type", "website", "property");
     setMeta("og:title", title, "property");
     setMeta("og:description", description, "property");
@@ -153,7 +153,7 @@ const SEO = ({
     setMeta("og:image:alt", title, "property");
     setMeta("og:locale", "en_IN", "property");
 
-    // TWITTER
+    // Twitter / X
     setMeta("twitter:card", "summary_large_image");
     setMeta("twitter:title", title);
     setMeta("twitter:description", description);

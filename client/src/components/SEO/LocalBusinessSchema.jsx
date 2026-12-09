@@ -80,10 +80,10 @@
 // export default LocalBusinessSchema;
 
 
-
 const SITE_URL = "https://www.thesmilemax.com";
 
 const LocalBusinessSchema = () => {
+
   const schema = {
     "@context": "https://schema.org",
     "@type": "Dentist",
