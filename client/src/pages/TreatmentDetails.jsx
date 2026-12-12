@@ -28,43 +28,83 @@ const TreatmentDetails = () => {
     ============================================================
     */
 
+    // const treatmentSEO = {
+    //     orthodontics: {
+    //         title: "Orthodontics Treatment | The SmileMax Dental Clinic",
+    //         description:
+    //             "Explore orthodontic treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for healthier alignment and a confident smile.",
+    //     },
+
+    //     pedodontics: {
+    //         title: "Pedodontics Treatment | The SmileMax Dental Clinic",
+    //         description:
+    //             "The SmileMax Dental Clinic provides professional pediatric dental care and pedodontic treatments for children in Muzaffarpur, Bihar.",
+    //     },
+
+    //     periodontics: {
+    //         title: "Periodontics Treatment | The SmileMax Dental Clinic",
+    //         description:
+    //             "Get professional periodontal care at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for healthy gums and better oral health.",
+    //     },
+
+    //     "root-canal-treatment": {
+    //         title: "Root Canal Treatment | The SmileMax Dental Clinic",
+    //         description:
+    //             "Learn about root canal treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, with professional dental care focused on comfort and oral health.",
+    //     },
+
+    //     "dental-implants": {
+    //         title: "Dental Implants | The SmileMax Dental Clinic",
+    //         description:
+    //             "Explore professional dental implant treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for restoring missing teeth and your smile.",
+    //     },
+
+    //     "teeth-whitening": {
+    //         title: "Teeth Whitening | The SmileMax Dental Clinic",
+    //         description:
+    //             "Discover professional teeth whitening treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for a brighter and more confident smile.",
+    //     },
+    // };
+
+
     const treatmentSEO = {
         orthodontics: {
-            title: "Orthodontics Treatment | The SmileMax Dental Clinic",
+            title: "Dental Braces & Orthodontist in Muzaffarpur | The SmileMax",
             description:
-                "Explore orthodontic treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for healthier alignment and a confident smile.",
+                "Explore orthodontic treatment and dental braces at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur. Learn about teeth alignment and treatment options.",
         },
 
         pedodontics: {
-            title: "Pedodontics Treatment | The SmileMax Dental Clinic",
+            title: "Children's Dentist in Muzaffarpur | The SmileMax",
             description:
-                "The SmileMax Dental Clinic provides professional pediatric dental care and pedodontic treatments for children in Muzaffarpur, Bihar.",
+                "Explore children's dental care at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur. Learn about pediatric dental care and children's oral health.",
         },
 
         periodontics: {
-            title: "Periodontics Treatment | The SmileMax Dental Clinic",
+            title: "Gum Treatment in Muzaffarpur | The SmileMax",
             description:
-                "Get professional periodontal care at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for healthy gums and better oral health.",
+                "Learn about gum treatment and periodontal care at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur.",
         },
 
         "root-canal-treatment": {
-            title: "Root Canal Treatment | The SmileMax Dental Clinic",
+            title: "Root Canal Treatment in Muzaffarpur | The SmileMax",
             description:
-                "Learn about root canal treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, with professional dental care focused on comfort and oral health.",
+                "Explore root canal treatment at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur. Get information about treatment options for damaged or infected teeth.",
         },
 
         "dental-implants": {
-            title: "Dental Implants | The SmileMax Dental Clinic",
+            title: "Dental Implants in Muzaffarpur | The SmileMax",
             description:
-                "Explore professional dental implant treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for restoring missing teeth and your smile.",
+                "Explore dental implant treatment at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur, for replacing missing teeth.",
         },
 
         "teeth-whitening": {
-            title: "Teeth Whitening | The SmileMax Dental Clinic",
+            title: "Teeth Whitening in Muzaffarpur | The SmileMax",
             description:
-                "Discover professional teeth whitening treatment at The SmileMax Dental Clinic in Muzaffarpur, Bihar, for a brighter and more confident smile.",
+                "Explore professional teeth whitening options at The SmileMax Dental Clinic in Juran Chhapra, Muzaffarpur.",
         },
     };
+
 
     const seo = treatmentSEO[slug];
 
@@ -422,7 +462,7 @@ const TreatmentDetails = () => {
                                     shadow-2xl
                                 "
                             >
-                                <img
+                                {/* <img
                                     src={treatment.image}
                                     alt={treatment.title}
                                     className="
@@ -435,6 +475,12 @@ const TreatmentDetails = () => {
                                         group-hover:scale-105
                                         sm:h-[430px]
                                     "
+                                /> */}
+
+                                <img
+                                    src={treatment.image}
+                                    alt={`${treatment.title} at The SmileMax Dental Clinic, Muzaffarpur`}
+                                    className="h-[360px] w-full object-cover"
                                 />
 
                                 <div

@@ -3,13 +3,20 @@ import { motion } from "framer-motion";
 import { ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 
 const Hero = () => {
+    // const services = [
+    //     "Teeth Whitening",
+    //     "Dental Check-ups",
+    //     "Missing Teeth Solutions",
+    //     "Dental Implants",
+    // ];
     const services = [
-        "Teeth Whitening",
         "Dental Check-ups",
-        "Missing Teeth Solutions",
+        "Root Canal Treatment",
         "Dental Implants",
+        "Teeth Whitening",
+        "Dental Braces",
+        "Missing Teeth Solutions",
     ];
-
     return (
         <section
             id="home"
@@ -82,12 +89,20 @@ const Hero = () => {
 
                         {/* SEO Description */}
 
-                        <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
+                        {/* <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
                             Looking for a trusted dentist in Muzaffarpur?
                             The SmileMax Dental Clinic in Juran Chhapra
                             provides personalized dental care, including
                             dental check-ups, teeth whitening, dental implants
                             and other dental treatments.
+                        </p> */}
+
+                        <p className="mt-6 max-w-xl text-sm leading-7 text-[var(--muted)] sm:text-base">
+                            Looking for a trusted dentist in Muzaffarpur?
+                            The SmileMax Dental Clinic is located in Juran Chhapra,
+                            providing personalized dental care, dental consultations,
+                            teeth cleaning, root canal treatment, dental implants,
+                            braces and teeth whitening.
                         </p>
 
                         {/* Services */}
